@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Ce dépôt est archivé. La configuration VPN est maintenant dans [VPNator](https://github.com/InsaLan/VPNator), la configuration locale est stockée dans [teteconfig](https://github.com/InsaLan/teteconfig)
+
 # Configuration QoS
 ## Configuration distante (sur les VPN)
 La configuration envoyée sur les vpn est le fichier `fireqos.conf` :
